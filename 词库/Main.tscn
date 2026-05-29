@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://d2ue3cq7c63hg"]
+
+[ext_resource type="Script" uid="uid://es0xassp56sg" path="res://Main.gd" id="1_glv2v"]
+
+[node name="Main" type="Control" unique_id=489763972]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_glv2v")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1618626149]
+layout_mode = 0
+offset_right = 665.0
+offset_bottom = 650.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1909010016]
+layout_mode = 2
+
+[node name="WordNumber" type="RichTextLabel" parent="MarginContainer/HBoxContainer" unique_id=2144955529]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="WordLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer" unique_id=212876396]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "词语显示"
+
+[node name="MeaningLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer" unique_id=416087165]
+visible = false
+custom_minimum_size = Vector2(600, 300)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "词意显示"
+
+[node name="RandomButton" type="Button" parent="." unique_id=1048999315]
+layout_mode = 0
+offset_left = 920.0
+offset_top = 46.0
+offset_right = 1020.0
+offset_bottom = 96.0
+text = "提取随机词"
+
+[node name="MeaningButton" type="Button" parent="." unique_id=1361609306]
+layout_mode = 0
+offset_left = 921.0
+offset_top = 108.0
+offset_right = 1032.0
+offset_bottom = 158.0
+text = "显示/隐藏词义"
+
+[node name="ReselectButton" type="Button" parent="." unique_id=233609361]
+layout_mode = 0
+offset_left = 1056.0
+offset_top = 5.0
+offset_right = 1144.0
+offset_bottom = 36.0
+text = "返回首页面"

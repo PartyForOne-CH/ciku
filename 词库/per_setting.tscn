@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://c3nfb3j3ywqf1"]
+
+[ext_resource type="Script" uid="uid://cuqcqrwk4t6mn" path="res://per_setting.gd" id="1_sv4ym"]
+
+[node name="PerSetting" type="Control" unique_id=2116513378]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_sv4ym")
+
+[node name="ConfirmButton" type="Button" parent="." unique_id=801550030]
+layout_mode = 0
+offset_left = 531.0
+offset_top = 458.0
+offset_right = 584.0
+offset_bottom = 496.0
+text = "完成"
+
+[node name="RangeSetting" type="HBoxContainer" parent="." unique_id=169101732]
+layout_mode = 0
+offset_left = 347.0
+offset_top = 248.0
+offset_right = 767.0
+offset_bottom = 288.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="RangeSetting" unique_id=1971443714]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "提取范围："
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="RangeSetting" unique_id=273663435]
+custom_minimum_size = Vector2(70, 40)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "from"
+horizontal_alignment = 1
+
+[node name="StartIndex" type="SpinBox" parent="RangeSetting" unique_id=1082462070]
+layout_mode = 2
+max_value = 315.0
+value = 1.0
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="RangeSetting" unique_id=547976388]
+custom_minimum_size = Vector2(70, 40)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "to"
+horizontal_alignment = 1
+
+[node name="EndIndex" type="SpinBox" parent="RangeSetting" unique_id=213710644]
+layout_mode = 2
+max_value = 315.0
+value = 20.0
+
+[node name="NumSettingContainer" type="HBoxContainer" parent="." unique_id=381445201]
+layout_mode = 0
+offset_left = 349.0
+offset_top = 295.0
+offset_right = 769.0
+offset_bottom = 335.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="NumSettingContainer" unique_id=1611912340]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "提取数量："
+
+[node name="Num" type="SpinBox" parent="NumSettingContainer" unique_id=1112217369]
+layout_mode = 2
+max_value = 315.0
+value = 20.0

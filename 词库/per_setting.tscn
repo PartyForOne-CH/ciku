@@ -15,57 +15,78 @@ offset_right = 584.0
 offset_bottom = 496.0
 text = "完成"
 
-[node name="RangeSetting" type="HBoxContainer" parent="." unique_id=169101732]
+[node name="SettingListContainer" type="VBoxContainer" parent="." unique_id=1456784251]
 layout_mode = 0
-offset_left = 347.0
-offset_top = 248.0
-offset_right = 767.0
-offset_bottom = 288.0
+offset_left = 322.0
+offset_top = 217.0
+offset_right = 770.0
+offset_bottom = 345.0
 
-[node name="RichTextLabel" type="RichTextLabel" parent="RangeSetting" unique_id=1971443714]
+[node name="CategorySetting" type="HBoxContainer" parent="SettingListContainer" unique_id=16967515]
+layout_mode = 2
+
+[node name="CategoryTypelabel" type="RichTextLabel" parent="SettingListContainer/CategorySetting" unique_id=1108299823]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+text = "词库类型"
+
+[node name="CategoryType" type="OptionButton" parent="SettingListContainer/CategorySetting" unique_id=1910084071]
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "容易望文生义的词语"
+popup/item_0/id = 0
+popup/item_1/text = "容易用错对象的成语"
+popup/item_1/id = 1
+popup/item_2/text = "易错成语"
+popup/item_2/id = 2
+popup/item_3/text = "实词辨析"
+popup/item_3/id = 3
+
+[node name="RangeSetting" type="HBoxContainer" parent="SettingListContainer" unique_id=169101732]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="SettingListContainer/RangeSetting" unique_id=1971443714]
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 text = "提取范围："
 
-[node name="RichTextLabel2" type="RichTextLabel" parent="RangeSetting" unique_id=273663435]
+[node name="RichTextLabel2" type="RichTextLabel" parent="SettingListContainer/RangeSetting" unique_id=273663435]
 custom_minimum_size = Vector2(70, 40)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 text = "from"
 horizontal_alignment = 1
 
-[node name="StartIndex" type="SpinBox" parent="RangeSetting" unique_id=1082462070]
+[node name="StartIndex" type="SpinBox" parent="SettingListContainer/RangeSetting" unique_id=1082462070]
 layout_mode = 2
 max_value = 315.0
 value = 1.0
 
-[node name="RichTextLabel3" type="RichTextLabel" parent="RangeSetting" unique_id=547976388]
+[node name="RichTextLabel3" type="RichTextLabel" parent="SettingListContainer/RangeSetting" unique_id=547976388]
 custom_minimum_size = Vector2(70, 40)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 text = "to"
 horizontal_alignment = 1
 
-[node name="EndIndex" type="SpinBox" parent="RangeSetting" unique_id=213710644]
+[node name="EndIndex" type="SpinBox" parent="SettingListContainer/RangeSetting" unique_id=213710644]
 layout_mode = 2
-max_value = 315.0
+max_value = 600.0
 value = 20.0
 
-[node name="NumSettingContainer" type="HBoxContainer" parent="." unique_id=381445201]
-layout_mode = 0
-offset_left = 349.0
-offset_top = 295.0
-offset_right = 769.0
-offset_bottom = 335.0
+[node name="NumSettingContainer" type="HBoxContainer" parent="SettingListContainer" unique_id=381445201]
+layout_mode = 2
 
-[node name="RichTextLabel" type="RichTextLabel" parent="NumSettingContainer" unique_id=1611912340]
+[node name="RichTextLabel" type="RichTextLabel" parent="SettingListContainer/NumSettingContainer" unique_id=1611912340]
 custom_minimum_size = Vector2(120, 40)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 text = "提取数量："
 
-[node name="Num" type="SpinBox" parent="NumSettingContainer" unique_id=1112217369]
+[node name="Num" type="SpinBox" parent="SettingListContainer/NumSettingContainer" unique_id=1112217369]
 layout_mode = 2
-max_value = 315.0
+max_value = 600.0
 value = 20.0

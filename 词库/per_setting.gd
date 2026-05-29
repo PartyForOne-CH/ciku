@@ -1,8 +1,10 @@
 extends Control
 @onready var confirm_button = $ConfirmButton
-@onready var word_num_edit = $NumSettingContainer/Num
-@onready var start_index_edit = $RangeSetting/StartIndex
-@onready var end_index_edit = $RangeSetting/EndIndex
+@onready var category_edit: OptionButton = $SettingListContainer/CategorySetting/CategoryType
+@onready var word_num_edit = $SettingListContainer/NumSettingContainer/Num
+@onready var start_index_edit = $SettingListContainer/RangeSetting/StartIndex
+@onready var end_index_edit = $SettingListContainer/RangeSetting/EndIndex
+var category: String
 var start_index :int
 var end_index :int
 # Called when the node enters the scene tree for the first time.
@@ -22,10 +24,12 @@ func _process(delta: float) -> void:
 func load_word_lib():
 	# 读取 JSON 文件
 	var file = FileAccess.open("res://wordbank.json", FileAccess.READ)
+	var data_all :Dictionary
 	if file:
 		var content = file.get_as_text()
-		Global.data = JSON.parse_string(content)
-		print(type_string(typeof(Global.data)))
+		data_all = JSON.parse_string(content)
+		Global.data = data_all[category]
+		print(type_string(typeof((Global.data))))
 		Global.word_list = Global.data.keys()
 		Global.word_list = Global.word_list.slice(start_index,end_index)
 		file.close()
@@ -36,6 +40,8 @@ func change_scene()->void:
 	get_tree().change_scene_to_file("res://Main.tscn")
 
 func _word_setting()->void:
+	category = category_edit.text
+	Global.category = category
 	start_index = start_index_edit.value-1
 	end_index = end_index_edit.value
 	Global.word_num = word_num_edit.value

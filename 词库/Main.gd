@@ -21,6 +21,8 @@ func _ready():
 func word_remain_reset():
 	for word in word_list:
 		word_copy.append(word)
+	#for i in range(len(word_list)):
+		#print(data[word_list[i]]['no'])
 	for i in range(word_num):
 		var random_index = randi() % word_copy.size()
 		word_remain.append(word_copy[random_index])
@@ -37,6 +39,7 @@ func _on_random_pressed():
 	
 	var random_index = randi() % word_remain.size()
 	word_label.text = word_remain[random_index]
+	#print(data)
 	meaning_label.text = data[word_remain[random_index]]['meaning']
 	word_remain.remove_at(random_index)
 	_word_left_update()

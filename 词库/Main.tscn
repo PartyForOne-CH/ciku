@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://es0xassp56sg" path="res://Main.gd" id="1_glv2v"]
 
+[sub_resource type="ButtonGroup" id="ButtonGroup_glv2v"]
+
 [node name="Main" type="Control" unique_id=489763972]
 layout_mode = 3
 anchors_preset = 0
@@ -31,6 +33,26 @@ size_flags_horizontal = 0
 size_flags_vertical = 4
 text = "词语显示"
 
+[node name="Node2D" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=946436406]
+layout_mode = 2
+
+[node name="Options1" type="CheckBox" parent="MarginContainer/HBoxContainer/Node2D" unique_id=1799572228]
+layout_mode = 2
+button_group = SubResource("ButtonGroup_glv2v")
+text = "1"
+
+[node name="Options2" type="CheckBox" parent="MarginContainer/HBoxContainer/Node2D" unique_id=1386292998]
+layout_mode = 2
+text = "2"
+
+[node name="Options3" type="CheckBox" parent="MarginContainer/HBoxContainer/Node2D" unique_id=1095992153]
+layout_mode = 2
+text = "3"
+
+[node name="Options4" type="CheckBox" parent="MarginContainer/HBoxContainer/Node2D" unique_id=1802186117]
+layout_mode = 2
+text = "4"
+
 [node name="MeaningLabel" type="RichTextLabel" parent="MarginContainer/HBoxContainer" unique_id=416087165]
 visible = false
 custom_minimum_size = Vector2(600, 300)
@@ -50,9 +72,9 @@ text = "提取随机词"
 [node name="MeaningButton" type="Button" parent="." unique_id=1361609306]
 layout_mode = 0
 offset_left = 921.0
-offset_top = 108.0
+offset_top = 168.0
 offset_right = 1032.0
-offset_bottom = 158.0
+offset_bottom = 218.0
 text = "显示/隐藏词义"
 
 [node name="ReselectButton" type="Button" parent="." unique_id=233609361]
@@ -62,3 +84,11 @@ offset_top = 5.0
 offset_right = 1144.0
 offset_bottom = 36.0
 text = "返回首页面"
+
+[node name="ComfirmButton" type="Button" parent="." unique_id=1700301844]
+layout_mode = 0
+offset_left = 921.0
+offset_top = 108.0
+offset_right = 1032.0
+offset_bottom = 158.0
+text = "确认选项正确"

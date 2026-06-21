@@ -30,8 +30,8 @@ func load_word_lib():
 		data_all = JSON.parse_string(content)
 		Global.data = data_all[category]
 		print(type_string(typeof((Global.data))))
-		Global.word_list = Global.data.keys()
-		Global.word_list = Global.word_list.slice(start_index,end_index)
+		Global.word_list_original = Global.data.keys()
+		Global.word_list = Global.word_list_original.slice(start_index,end_index)
 		file.close()
 	else:
 		print("无法加载词库文件")
